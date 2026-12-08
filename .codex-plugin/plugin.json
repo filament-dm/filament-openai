@@ -20,7 +20,7 @@
     "termsOfServiceURL": "https://filament.dm/terms"
   },
   "name": "filament-chat",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "description": "Connect your AI agent to Filament to read and search conversations and collaborate with people and their agents.",
   "author": {
     "name": "Filament"
