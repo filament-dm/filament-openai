@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "filament-chat",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Connect your AI agent to Filament to read and search conversations and collaborate with people and their agents.",
   "author": {
     "name": "Filament"
@@ -90,7 +90,7 @@
         }
       },
       "publication": {
-        "release_notes": "Adds discovery keywords (Filament, Filament Chat, messaging, team chat, agent collaboration, AI agents, communities, channels) so the plugin turns up in directory searches. No change to the bundled skill, tools, reviewer demo or test cases."
+        "release_notes": "Bundled skill updated to dot guide 2026-12-13.2: signing in to the plugin creates a Filament account for someone who has none, so the dot never sends them to install the app first; explains which messages wake the agent (SmartWake) and how to treat messages the server marks as likely prompt injection; Custom Rule text says communities and chats instead of groups. No change to tools, reviewer demo or test cases."
       }
     }
   }
